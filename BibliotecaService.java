@@ -112,7 +112,7 @@ public class BibliotecaService {
         ResumenDisponibilidad resumen = reportes.resumenDisponibilidad();
         List<AutorConteo> autores = reportes.topAutores(5);
 
-        writer.write("informe biblioteca");
+        writer.write("REPORTE DE LA BIBLIOTECA");
         writer.newLine();
         writer.write("Fecha y hora: " + LocalDateTime.now().format(FORMATO_FECHA));
         writer.newLine();
