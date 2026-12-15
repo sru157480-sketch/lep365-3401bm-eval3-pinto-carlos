@@ -1,0 +1,5 @@
+﻿out/
+*.class
+datos/biblioteca.bin
+datos/reporte.txt
+.idea/workspace.xml
