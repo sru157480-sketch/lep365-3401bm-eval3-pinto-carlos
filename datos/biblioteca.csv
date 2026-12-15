@@ -1,0 +1,16 @@
+codigo;tipo;titulo;anio;paginas;autor;numero;periodicidad;disponible
+LIB-001;Libro;Cien años de soledad;1967;471;Gabriel García Márquez;;;false
+LIB-002;Libro;El amor en los tiempos del cólera;1985;368;Gabriel García Márquez;;;true
+LIB-003;Libro;Crónica de una muerte anunciada;1981;120;Gabriel García Márquez;;;false
+LIB-004;Libro;La casa de los espíritus;1982;433;Isabel Allende;;;true
+LIB-005;Libro;Eva Luna;1987;360;Isabel Allende;;;true
+LIB-006;Libro;Rayuela;1963;600;Julio Cortázar;;;false
+LIB-007;Libro;Ficciones;1944;174;Jorge Luis Borges;;;true
+LIB-008;Libro;El Aleph;1949;146;Jorge Luis Borges;;;true
+LIB-009;Libro;Pedagogía del oprimido;1968;240;Paulo Freire;;;true
+LIB-010;Libro;Los ríos profundos;1958;320;José María Arguedas;;;true
+REV-001;Revista;Revista Semana;2024;80;;1500;Semanal;
+REV-002;Revista;National Geographic;2023;120;;45;Mensual;
+REV-003;Revista;Muy Interesante;2022;100;;388;Mensual;
+REV-004;Revista;Revista Credencial;2021;90;;300;Mensual;
+REV-005;Revista;Ciencia Hoy;2020;70;;12;Bimestral;
